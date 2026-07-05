@@ -1,0 +1,5 @@
+https://onepush.query.yahoo.com [000FAIL]
+https://yimg.com [200]
+https://apis.mail.yahoo.com [404]
+https://data.mail.yahoo.com [404]
+https://proddata.xobni.yahoo.com [404]
